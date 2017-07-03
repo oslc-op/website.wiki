@@ -1,3 +1,5 @@
+![OSLC Logo](https://oslc.github.io/img/logo.png)
+
 Here are some basics to help drive the site design.
 
 * Unique Site Branding
