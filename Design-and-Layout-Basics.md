@@ -21,4 +21,7 @@ Here are some basics to help drive the site design.
   * See: https://github.com/OSLC/oslc-site-hugo/issues/1
 * Blog pages
   * Should retain features typical of other blog platforms, such as widgets sidebar (tags, categories, ...), pagination, and so on.
+  * Support for Discourse comments. Some Hugo themes have this, some do not. See related posts.
+    * http://academy.ghost.org/how-to-use-discourse-for-commenting-on-your-ghost-blog/
+    * https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963
 * Easy access to site search, consistent across all pages
