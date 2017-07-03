@@ -12,8 +12,8 @@ Here are some basics to help drive the site design.
   * Sections can have different type of content, e.g. with text, images, sub-sections, a mixture
 * Site Navigation
   * A basic navigation at or near the top that persists across all pages
-  * Home | Contribute | About | Resources | News
-﻿* Sub-Navigation
+  * Home \| Contribute \| About \| Resources \| News
+* Sub-Navigation
   * For some site pages, e.g. About, there will be sub-pages
   * On these pages there should be a menu below the main menu
   * Example: http://onosproject.org/mission/
