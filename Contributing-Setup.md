@@ -33,6 +33,7 @@ If you are not an approved contributor to these repositories, you will need to r
 
 * Get the static content
   * `git clone git@github.com:OSLC/oslc-site-hugo.git` && `cd oslc-site-hugo`
+  * If it is a fork, you will need to clone that repository instead
 * Make your website work locally.
   * `hugo server -w`
   * In your browser, load the url: http://localhost:1313/
