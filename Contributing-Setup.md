@@ -70,17 +70,25 @@ Contribution guidelines to come...
 ### To oslc.co
 
 * Login to server
-`ssh -A root@165.227.5.255`
+```
+ssh -A root@165.227.5.255
+```
 
 * Go to the directory where the website will be hosted
-`cd ../www/var`
+```
+cd ../www/var
+```
 
 * Clone the repository with the static files
-`git clone git@github.com:OSLC/oslc.github.io.git`
+```
+git clone git@github.com:OSLC/oslc.github.io.git
+```
 
 * Add site file to NGINX sites-enabled directory
-`cd /etc/nginx/sites-enabled`
-`vim oslc.co`
+```
+cd /etc/nginx/sites-enabled
+vim oslc.co
+```
 
 * Add config to file
 ```
@@ -96,7 +104,9 @@ server {
 ```
 
 * Restart NGINX
-`service nginx restart`
+```
+service nginx restart
+```
 
 
 Happy Hacking!
