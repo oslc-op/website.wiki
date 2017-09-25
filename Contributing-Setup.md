@@ -83,7 +83,7 @@ Contribution guidelines to come...
 `vim oslc.co`
 
 * Add config to file
-`
+```
 server {
   listen 80;listen [::]:80;
   server_name oslc.co;
@@ -93,7 +93,7 @@ server {
     index index.html index.php;
   }
 }
-`
+```
 
 * Restart NGINX
 `service nginx restart`
