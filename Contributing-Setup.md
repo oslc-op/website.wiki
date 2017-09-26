@@ -69,6 +69,8 @@ Contribution guidelines to come...
 
 ### To oslc.co
 
+#### First time
+
 * Login to server
 ```
 ssh -A root@165.227.5.255
@@ -76,7 +78,7 @@ ssh -A root@165.227.5.255
 
 * Go to the directory where the website will be hosted
 ```
-cd ../www/var
+cd ../var/www
 ```
 
 * Clone the repository with the static files
@@ -107,6 +109,27 @@ server {
 ```
 service nginx restart
 ```
+#### Update production
 
+* To update oslc.co run the _deploy.sh_ script in the _oslc-site-hugo_ folder & reindex search
+```
+./deploy.sh "Your optional commit message"
+~/static-src > node site.js
+```
+
+* Login to server
+```
+ssh -A root@165.227.5.255
+```
+
+* Go to the directory where the website is hosted
+```
+cd ../var/www/oslc.co
+```
+
+* Pull updates from repository
+```
+git pull origin master
+```
 
 Happy Hacking!
