@@ -109,15 +109,29 @@ server {
 ```
 service nginx restart
 ```
+
+
+* Log out of the server
+```
+exit
+```
+
 #### Update production
 
-* To update oslc.co run the _deploy.sh_ script in the _oslc-site-hugo_ folder & reindex search
+* Regenerate the site index for search
+```
+cd static-src
+node site.js
+cd ..
+```
+Make sure to commit and push the changes to master.
+
+* Run the _deploy.sh_ script in the _oslc-site-hugo_ folder
 ```
 ./deploy.sh "Your optional commit message"
-~/static-src > node site.js
 ```
 
-* Login to server
+* Login to the server
 ```
 ssh -A root@165.227.5.255
 ```
@@ -130,6 +144,11 @@ cd ../var/www/oslc.co
 * Pull updates from repository
 ```
 git pull origin master
+```
+
+* Log out of the server
+```
+exit
 ```
 
 Happy Hacking!
