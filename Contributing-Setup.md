@@ -124,7 +124,7 @@ cd static-src
 node site.js
 cd ..
 ```
-Make sure to commit and push the changes to master.
+** **Make sure to commit and push the changes to master.**
 
 * Run the _deploy.sh_ script in the _oslc-site-hugo_ folder
 ```
