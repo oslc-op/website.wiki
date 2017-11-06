@@ -1,12 +1,14 @@
-# How to Create a News / Blog Post on the OSLC site
+# How to Create a News / Blog Post on the OSLC Site
 
 1. Firstly, clone the 'OSLC/oslc-site-hugo' repository.
 2. Create the markdown file for your post. Name the file with something meaningful, but not too long. Uses dashes to separate words, and use lowercase for all characters in the name.
 
 There are 2 ways to create the file:
-* copy an existing post (in the 'content/news' folder) and change the information in the post. This means changing the value of the metadata fields, and replacing the content with the content of the new post
+* copy an existing post (in the 'content/news' folder) and change the information in the post. This means changing the value of the metadata fields, and replacing the content with the content of the new post.
+
 OR
-* From the repository route, type 'hugo new news/filename.md' replacing filename with the name of the post. The new file will be in the 'content/news' folder.
+
+* From the repository root, type 'hugo new news/filename.md' replacing filename with the name of the post. The new file will be in the 'content/news' folder.
 
 3. It is recommended to add an image or images to your post. This can be done by adding the 'figure syntax'. 
 
