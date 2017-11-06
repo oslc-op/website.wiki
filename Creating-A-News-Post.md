@@ -1,4 +1,4 @@
-# How to Create a Blog Post on the OSLC site
+# How to Create a News / Blog Post on the OSLC site
 
 1. Firstly, clone the 'OSLC/oslc-site-hugo' repository.
 2. Create the markdown file for your post. Name the file with something meaningful, but not too long. Uses dashes to separate words, and use lowercase for all characters in the name.
