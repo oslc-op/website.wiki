@@ -1,6 +1,6 @@
 Table Of Contents:
 
-*[[Site Users Guide]]
-* Contributing Setup
-* Creating a News Post
+* [Users Guide](https://github.com/OSLC/oslc-site-hugo/blob/master/user_guide.md)
+* [[Contributing Setup]]
+* [[Creating A News Post]]
 * [[Adding a FAQ Entry]]
