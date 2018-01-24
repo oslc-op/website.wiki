@@ -9,7 +9,8 @@ This is intended as a reference on how to add, remove or edit content from the w
 [Home Page](#home-page)
 
 <a name="about-hugo"/>
-##About Hugo
+
+## About Hugo
 
 Before diving into specifics it will be helpful to have a short peak at how we're using Hugo to render the website's content.
 
@@ -64,6 +65,7 @@ I hope this makes it a bit clearer moving forward as to the structure that can b
 
 
 <a name="header-footer-hero-base"/>
+
 ## Header, Footer, Hero and Base Parameters
 
 ### Header
@@ -102,7 +104,7 @@ As of right now we advise caution when adding links, as there's limited space of
 
 ### Footer
 
-As of the righting of this document there aren't any links or much content in the footer aside from OSLC's social media links. I'll update the document when this changes.
+As of the writing of this document there aren't any links or much content in the footer aside from OSLC's social media links. I'll update the document when this changes.
 
 ### Hero
 
@@ -126,6 +128,7 @@ _Note: For now we don't use any other base parameters, will update it in case th
 
 
 <a name="home-page"/>
+
 ## Home Page
 
 Content is at: `BASE/Content/_index.md`
