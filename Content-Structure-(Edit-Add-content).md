@@ -14,13 +14,13 @@ This is intended as a reference on how to add, remove or edit content from the w
 
 Before diving into specifics it will be helpful to have a short peak at how we're using Hugo to render the website's content.
 
-In Hugo pages and their layout are defined using a folder structure. Inside the `BASE/content` folder is where Hugo stores the content for each page. Inside that folder each sub-folder defines the website page hierarchy. For a page exists we need a markdown file. Those are used to store all the information in that page.
+In Hugo pages and their layout are defined using a folder structure. Inside the `/content` folder is where Hugo stores the content for each page. Inside that folder each sub-folder defines the website page hierarchy. For a page exists we need a markdown file. Those are used to store all the information in that page.
 
 For the base pages representative of that hierarchy point Hugos identifies them by `_index.md`. this is mandatory as part of Hugo.
 
-For instance, the contents of the homepage can be found at `BASE/content/_index.md` which is what you see when you open "oslc.co". The same can be said for the About page content, which is found at `BASE/content/about/_index.md`. The sub-folder _about_ defines all pages inside _oslc.co/about_ with the index file representing the base page for that folder.
+For instance, the contents of the homepage can be found at `/content/_index.md` which is what you see when you open "oslc.co". The same can be said for the About page content, which is found at `/content/about/_index.md`. The sub-folder _about_ defines all pages inside _oslc.co/about_ with the index file representing the base page for that folder.
 
-However in some pages it makes sense to have sub-pages within that hierarchy. For example for News. `BASE/content/news/_index.md` contains the information in _oslc.co/news_ but every other markdown file in that folder represents a news post.. ie: `BASE/content/news/this-is-a-post.md` would be found at _oslc.co/news/this-is-a-post_.
+However in some pages it makes sense to have sub-pages within that hierarchy. For example for News. `/content/news/_index.md` contains the information in _oslc.co/news_ but every other markdown file in that folder represents a news post.. ie: `/content/news/this-is-a-post.md` would be found at _oslc.co/news/this-is-a-post_.
 
 This should help you understand where to find the files you need for the content you wanna edit within Hugo.
 
@@ -70,7 +70,7 @@ I hope this makes it a bit clearer moving forward as to the structure that can b
 
 ### Header
 
-The header links are defined in `BASE/config.toml`. There you'll find a section with the following:
+The header links are defined in `/config.toml`. There you'll find a section with the following:
 ```
 # Main Menu
 
@@ -131,7 +131,7 @@ _Note: For now we don't use any other base parameters, will update it in case th
 
 ## Home Page
 
-Content is at: `BASE/Content/_index.md`
+Content is at: `/Content/_index.md`
 
 The home page is currently separated in a few sections, we'll talk about each individually.
 
