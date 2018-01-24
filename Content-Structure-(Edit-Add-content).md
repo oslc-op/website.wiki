@@ -185,7 +185,8 @@ understand_documents_title = "Title" //Left column
 understand_data_title = "Title" //Right column
 
 //Row info
-//Every row has at least a image and a paragraph and in the parameter name you can tell which column it belongs to
+//Every row has at least a image and a paragraph 
+//In the parameter name you can tell which column it belongs to
 //The _n_ is replaced by the row number in the file
 understand_documents_n_image = "example.svg"
 understand_documents_n_paragraph = "Paragraph under the image"
@@ -193,7 +194,8 @@ understand_documents_n_paragraph = "Paragraph under the image"
 understand_data_n_image = "example.svg"
 understand_data_n_paragraph = "Paragraph under the image"
 
-//For the first row there are two parameters used for the note under the paragraph (only one the column documents is shown but there are the same values for .._data_.. as well)
+//For the first row there are two parameters used for the note under the paragraph 
+//(only one the column documents is shown but there are the same values for .._data_.. as well)
 understand_documents_1_note = "URL represented by" //Text
 understand_documents_1_icon = "fa-link" //fontawesome icon (see reference bellow)
 
@@ -212,7 +214,8 @@ understand_data_4_mashup = [
   "Memtor Graphics Context",
   "Koneksys KLD"
 ]
-//On the second list keeping the indexes matched is vital. Otherwise the link will go to the wrong item in the list
+//On the second list keeping the indexes matched is vital. 
+//Otherwise the link will go to the wrong item in the list
 understand_data_4_mashup_urls = [
   "https://www.ibm.com/us-en/marketplace/application-lifecycle-management",
   "https://www.ibm.com/us-en/marketplace/engineering-analytics",
@@ -256,7 +259,7 @@ benefits = [
   "fa-puzzle-piece",
   ...
 ]
-//Once again, matching the indexes properly is the only way to guarantee the right benefit will have it's description and icons
+//Once again, matching the indexes is necessary
 ...
 ```
 
