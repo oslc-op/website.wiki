@@ -145,11 +145,11 @@ This section is composed of 3 parameters:
 ```
 ...
 
-//Section title
+<!-- Section title -->
 digitalThread_title = "Title"
-//text under the title
+<!--  text under the title -->
 digitalThread_subtitle = "text here"
-//the image (just the image name and extension) 
+<!--  the image (just the image name and extension) -->
 digitalThread_image = "example.png"
 
 ...
@@ -161,68 +161,79 @@ Here we have more parameters as there's now more content, it is as follow:
 ```
 ...
 
-inspiredBy_title = "Title" //Section title
-inspiredBy_subtitle = "Text here" //text under the title
+<!-- Section title -->
+inspiredBy_title = "Title"
+<!-- text under the title -->
+inspiredBy_subtitle = "Text here" 
 
 ...
 ```
-Then we have the contents for each collumn
+Then we have the contents for each collumn:
 ```
-//Here the name before was chosen for the first column and after for the right column
-inspiredBy_before_title = "Title" //Title at the top of this columns
-inspiredBy_before_image = "example.png" //Image name and extension
-inspiredBy_before_paragraph = "There were many..." //The paragraph right under the image
 
-//same can be said for the second columm
-inspiredBy_after_title = "Title" //Title at the top of this columns
-inspiredBy_after_image = "example.png" //Image name and extension
-inspiredBy_after_paragraph = "There were many..." //The paragraph right under the image
+<!-- Here the name before was chosen for the first column and after for the right column -->
+<!-- Title at the top of this columns -->
+inspiredBy_before_title = "Title"
+<!-- Image name and extension -->
+inspiredBy_before_image = "example.png"
+<!-- The paragraph right under the image -->
+inspiredBy_before_paragraph = "There were many..." 
+
+<!-- same can be said for the second columm -->
+<!-- Title at the top of this columns -->
+inspiredBy_after_title = "Title"
+<!-- Image name and extension -->
+inspiredBy_after_image = "example.png" 
+<!-- The paragraph right under the image -->
+inspiredBy_after_paragraph = "There were many..." 
 ```
 
 ### OSLC Concepts
 
 This section had to be broken down a bit more since we now have more rows. And since they are not the same in term of content using something like a list wasn't possible here. See bellow:
 ```
-//Base section parameters
+<!-- Base section parameters -->
 understand_title = "Title"
 understand_subtitle = "Subtitle"
 
-//Column titles
-understand_documents_title = "Title" //Left column
-understand_data_title = "Title" //Right column
+<!-- Column titles -->
+<!-- Left column -->
+understand_documents_title = "Title"
+<!-- Right column -->
+understand_data_title = "Title" 
 
-//Row info
-//Every row has at least a image and a paragraph 
-//In the parameter name you can tell which column it belongs to
-//The _n_ is replaced by the row number in the file
+<!-- Row info -->
+<!-- Every row has at least a image and a paragraph -->
+<!-- In the parameter name you can tell which column it belongs to -->
+<!-- The _n_ is replaced by the row number in the file -->
 understand_documents_n_image = "example.svg"
 understand_documents_n_paragraph = "Paragraph under the image"
 
 understand_data_n_image = "example.svg"
 understand_data_n_paragraph = "Paragraph under the image"
 
-//For the first row there are two parameters used for the note under the paragraph 
-//(only one the column documents is shown but there are the same values for .._data_.. as well)
+<!-- For the first row there are two parameters used for the note under the paragraph  -->
+<!-- (only one the column documents is shown but there are the same values for .._data_.. as well) -->
 understand_documents_1_note = "URL represented by" //Text
 understand_documents_1_icon = "fa-link" //fontawesome icon (see reference bellow)
 
-//And the last row have a list of examples of mashup applications 
-//separated by comma
+<!-- And the last row have a list of examples of mashup applications -->
+<!-- separated by comma -->
 understand_documents_4_mashup = [
   "Google Search",
   "Mozilla Firefox",
   "Google Analytics"
 ]
 
-//For the _data_ column there is a second list because we add links to the original resource
+<!-- For the _data_ column there is a second list because we add links to the original resource -->
 understand_data_4_mashup = [
   "IBM RCLM",
   "IBM RELM",
   "Memtor Graphics Context",
   "Koneksys KLD"
 ]
-//On the second list keeping the indexes matched is vital. 
-//Otherwise the link will go to the wrong item in the list
+<!-- On the second list keeping the indexes matched is vital. --> 
+<!-- Otherwise the link will go to the wrong item in the list -->
 understand_data_4_mashup_urls = [
   "https://www.ibm.com/us-en/marketplace/application-lifecycle-management",
   "https://www.ibm.com/us-en/marketplace/engineering-analytics",
@@ -239,11 +250,11 @@ There click on the desired icon to see the class that references that icon (only
 Benefits the base section content such as the title and subtitle but all else is held in three lists. See bellow:
 ```
 ...
-//Base content
+<!-- Base content -->
 benefits_title = "Title"
 benefits_subtitle = "Subtitle"
 
-//Title of each benefit
+<!-- Title of each benefit -->
 benefits = [
   "Benefit 1",
   "Benefit 2",
@@ -251,7 +262,7 @@ benefits = [
   ...
 ]
 
-//Description of each benefit
+<!-- Description of each benefit -->
 benefits_description = [
   "Lorem ipsum...",
   "Lorem ipsum...",
@@ -259,14 +270,14 @@ benefits_description = [
   ...
 ]
 
-//icon of each benefit (from font awesome)
+<!-- icon of each benefit (from font awesome) -->
 benefits = [
   "fa-unlock",
   "fa-refresh",
   "fa-puzzle-piece",
   ...
 ]
-//Once again, matching the indexes is necessary
+<!-- Once again, matching the indexes is necessary -->
 ...
 ```
 
@@ -274,9 +285,9 @@ benefits = [
 
 Much simpler section, see bellow:
 ```
-// Section title
+<!-- Section title -->
 specifications_title = "Specifications"
-// Section paragraphs (It was made this way in case more paragraphs need to be added)
+<!-- Section paragraphs (It was made this way in case more paragraphs need to be added) -->
 specifications_paragraphs = [
   "paragraph 1",
   "paragraph 2"
@@ -288,12 +299,12 @@ specifications_paragraphs = [
 This section contains a list of images and has some differences over the others. See bellow:
 
 ```
-// Section title
+<!-- Section title -->
 supporters_title = "Supported By"
-// This is the text after the logos
+<!-- This is the text after the logos -->
 supporters_outro = "And many more!"
 
-// Now here there are two lists, the first simple and for the images
+<!-- Now here there are two lists, the first simple and for the images -->
 supporters = [
   "logo.png",
   "logo.png",
@@ -301,7 +312,7 @@ supporters = [
   ...
 ]
 
-// This list adds a class to the image, controlling it's maximum size
+<!-- This list adds a class to the image, controlling it's maximum size -->
 supporters_size = [
   "full",
   "eighty",
@@ -317,9 +328,9 @@ Classes are supported in steps of five from "full" to "fifty" and control the wi
 See bellow:
 
 ```
-// Section title
+<!-- Section title -->
 news_title = "Latest News"
-// Section subtitle
+<!-- Section subtitle -->
 news_subtitle = "Annoucements, Articles, Updates, and many more!"
 ```
 
@@ -337,32 +348,37 @@ See bellow:
 
 ```
 +++
-mission_title = "Our Mission" //Section Title
-mission_subtitle = "What we are trying to achieve" //Section subtitle
+<!-- Section Title -->
+mission_title = "Our Mission" 
+<!-- Section subtitle -->
+mission_subtitle = "What we are trying to achieve" 
 mission_content = [
-  //Section content, each item in this list represents a paragraph
-  "The community is striving to pull...", // Separate the paragraphs with comma
+  <!-- Section content, each item in this list represents a paragraph -->
+  <!-- Separate the paragraphs with comma -->
+  "The community is striving to pull...", 
 ]
 +++
 ```
 
 ### People
 
-Here's where the Steering Committee members are listed. See bellow:
+Here's where the Steering Committee members are listed(list currently taken from [here](https://wiki.oasis-open.org/oslc-sc)). See bellow:
 
 ```
 +++
-people_title = "Steering Committee" // Section Title
-people_subtitle = "The Steering Committee is responsible for all things OSLC" // Section Subtitle
+<!-- Section Title -->
+people_title = "Steering Committee" 
+<!-- Section Subtitle -->
+people_subtitle = "The Steering Committee is responsible for all things OSLC" 
 members = [ 
-  // List of member names (currently in alphabetical order)
+  <!-- List of member names (currently in alphabetical order) -->
   "Member One",
   "Member Two",
   "Member Two"
 ]
 company = [
-  // List of member company they represent
-  // As indicated in the content in this example, the indexes must match for each member
+  <!-- List of member company they represent -->
+  <!-- As indicated in the content in this example, the indexes must match for each member -->
   "Company of Member One",
   "Company of Member Two",
   "Company of Member Three"
@@ -372,4 +388,89 @@ company = [
 
 ### Supporters
 
-This list all the official OSLC supporters. See bellow: (list currently taken from [here](https://wiki.oasis-open.org/oslc-sc))
+This list all the official OSLC supporters(List taken from [here](http://www.oasis-oslc.org/members)). See bellow:
+
+```
++++
+<!-- Section Title -->
+supporters_title = "Supporters"
+<!-- Section Subtitle -->
+supporters_subtitle = "The many supporters of OSLC"
+
+<!-- Supporters are separated by 3 types -->
+<!-- Type 1 title -->
+supporters_type_1_title = "Foundational Sponsor-level members"
+<!-- Type 1 supporters list-->
+supporters_type_1_list = [
+  <!-- Separated by comma -->
+  "supporter1",
+]
+<!-- Type 1 supporters url list -->
+<!-- indexes must match -->
+supporters_type_1_url_list = [
+  "http://www.supporter1.com",
+]
+
+<!-- Type 2 title -->
+supporters_type_2_title = "Sponsor-level members"
+<!-- Type 2 supporters list -->
+supporters_type_2_list = [
+  "supporter2",
+  "supporter3",
+  "supporter4",
+]
+<!-- Type 2 supporters url list -->
+<!-- indexes must match -->
+supporters_type_2_url_list = [
+  "https://www.supporter2.com/",
+  "https://www.supporter3.com/",
+  "https://www.supporter4.com/",
+]
+
+<!-- Type 3 title -->
+supporters_type_3_title = "Contributor-level members"
+<!-- Type 3 supporters list -->
+supporters_type_3_list = [
+  "supporter4",
+  "supporter5",
+  "supporter6",
+]
+<!-- Type 3 supporters url list -->
+<!-- indexes must match -->
+supporters_type_3_url_list = [
+  "https://www.supporter4.com/",
+  "https://www.supporter5.com/",
+  "https://www.supporter6.com/",
+]
++++
+```
+
+### FAQ
+
+See bellow:
+
+```
++++
+
+<!-- Section Title -->
+faq_title = "Frequently Asked Questions"
+<!-- Section Subtitle -->
+faq_subtitle = "Your OSLC questions, answered. Select a question to reveal the answer"
+
+<!-- List of Questions -->
+faq_questions = [
+  "Question one",
+  "Question two",
+  "Question three",
+]
+
+<!-- List of Answers -->
+<!-- indexes must match -->
+faq_answers = [
+  "Answer one",
+  "Answer two",
+  "Answer three",
+]
+
++++
+```
