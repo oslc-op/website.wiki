@@ -8,6 +8,8 @@ This is intended as a reference on how to add, remove or edit content from the w
 
 [Home Page](#home-page)
 
+[About Page](#about-page)
+
 <a name="about-hugo"/>
 
 ## About Hugo
@@ -113,7 +115,9 @@ The title and sub-title of each page is defined in the Parameters of that page. 
 ```
 +++
 ...
+// Title in the larger font
 heroTitle = "Hero Title"
+// Brief text under the title
 heroSubtitle = "Here you can give a brief description of what lies ahead!"
 +++
 ```
@@ -131,7 +135,7 @@ _Note: For now we don't use any other base parameters, will update it in case th
 
 ## Home Page
 
-Content is at: `/Content/_index.md`
+Content is at: `/content/_index.md`
 
 The home page is currently separated in a few sections, we'll talk about each individually.
 
@@ -141,9 +145,12 @@ This section is composed of 3 parameters:
 ```
 ...
 
-digitalThread_title = "Title" //Section title
-digitalThread_subtitle = "text here" //text under the title
-digitalThread_title = "example.png" //the image (just the image name and extension)
+//Section title
+digitalThread_title = "Title"
+//text under the title
+digitalThread_subtitle = "text here"
+//the image (just the image name and extension) 
+digitalThread_image = "example.png"
 
 ...
 ```
@@ -315,3 +322,54 @@ news_title = "Latest News"
 // Section subtitle
 news_subtitle = "Annoucements, Articles, Updates, and many more!"
 ```
+
+<a name="about-page"/>
+
+## About Page
+
+Content is at: `/content/about/_index.md`
+
+The about page is currently separated in a few sections, we'll talk about each individually.
+
+### Mission
+
+See bellow:
+
+```
++++
+mission_title = "Our Mission" //Section Title
+mission_subtitle = "What we are trying to achieve" //Section subtitle
+mission_content = [
+  //Section content, each item in this list represents a paragraph
+  "The community is striving to pull...", // Separate the paragraphs with comma
+]
++++
+```
+
+### People
+
+Here's where the Steering Committee members are listed. See bellow:
+
+```
++++
+people_title = "Steering Committee" // Section Title
+people_subtitle = "The Steering Committee is responsible for all things OSLC" // Section Subtitle
+members = [ 
+  // List of member names (currently in alphabetical order)
+  "Member One",
+  "Member Two",
+  "Member Two"
+]
+company = [
+  // List of member company they represent
+  // As indicated in the content in this example, the indexes must match for each member
+  "Company of Member One",
+  "Company of Member Two",
+  "Company of Member Three"
+]
++++
+```
+
+### Supporters
+
+This list all the official OSLC supporters. See bellow: (list currently taken from [here](https://wiki.oasis-open.org/oslc-sc))
