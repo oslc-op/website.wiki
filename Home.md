@@ -4,3 +4,5 @@ Table Of Contents:
 * [[Contributing Setup]]
 * [[Creating A News Post]]
 * [[Adding a FAQ Entry]]
+* [[Design and Layout Basics]]
+* [[NGINX Redirects]]
