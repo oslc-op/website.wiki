@@ -37,6 +37,14 @@ If you are not an approved contributor to these repositories, you will need to r
   * In your browser, load the url: http://localhost:1313/
 * Once you are happy with the results, _Ctrl+C_ (kill server) then if you want to see your changes live check the deployment section bellow
 
+## Style updates
+
+```
+npm install -g sass
+cd themes/oslc/static
+sass scss/oslc.scss:./oslc.css
+```
+
 ## Making and Testing Changes
 
 * After making changes, you can test them locally.
