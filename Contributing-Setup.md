@@ -41,7 +41,7 @@ If you are not an approved contributor to these repositories, you will need to r
 
 ```
 npm install -g sass
-cd themes/oslc/static
+cd themes/oslc/static/css
 sass scss/oslc.scss:./oslc.css
 ```
 
