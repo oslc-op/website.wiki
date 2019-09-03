@@ -25,7 +25,7 @@ Be sure the add the image to the repository in the 'static/img' folder.
 * date - the date of the post
 * author - Name of the post autor
 * author_uri - a url to a page of the author. This can be their homepage, linkedin profile, or similar.
-* tags - a comma separated list of tags for the post, each one in double quotes
+* tags - a comma separated list of tags for the post, each one in double quotes. **'external'-tagged entries must be published as [headless leaf bundles](https://gohugo.io/content-management/page-bundles/#headless-bundle)**
 * title - The title of the blog post
 * banner - a relative path to the image associated with the post. This image will appear on the News index page in the post preview, as well as at the top of the blog post.
 * url - a relative url of where the post will appear on the site. It should always be in the news section, this starting with 'news/'. The second part of the path should mirror the file name, but they do not need to always match exactly
