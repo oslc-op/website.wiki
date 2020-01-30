@@ -123,7 +123,7 @@ git pull origin master
 
 * generate hugo site
 ```
-hugo -b http://oslc.co/ -t oslc
+hugo -b https://open-services.net/ -t oslc
 ```
 
 * Add and push changes to reposotiry
